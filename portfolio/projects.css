@@ -1,0 +1,28 @@
+nav a, summary {
+    color: #e4c37d;
+}
+
+nav a + a {
+    margin-left: 1rem;
+}
+
+summary {
+    cursor: pointer;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.gallery figure {
+    margin: 0;
+}
+
+.gallery img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
